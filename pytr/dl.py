@@ -9,11 +9,10 @@ from pathvalidate import sanitize_filepath
 from requests import Response
 from requests_futures.sessions import FuturesSession  # type: ignore[import-untyped]
 
-# ORIGINAL CAMBIADO
-from inversionesweb.controller.tradeRepublic.pytr.event import Event
-from inversionesweb.controller.tradeRepublic.pytr.timeline import Timeline
-from inversionesweb.controller.tradeRepublic.pytr.transactions import TransactionExporter
-from inversionesweb.controller.tradeRepublic.pytr.utils import get_logger
+from .event import Event
+from .timeline import Timeline
+from .transactions import TransactionExporter
+from .utils import get_logger
 
 event_subfolder_mapping = {
     "OUTGOING_TRANSFER_DELEGATION": "Auszahlungen",

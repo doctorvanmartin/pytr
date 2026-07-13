@@ -13,18 +13,17 @@ from pathlib import Path
 
 import shtab
 
-# ORIGINAL MODIFICADO
-from inversionesweb.controller.tradeRepublic.pytr.account import login
-from inversionesweb.controller.tradeRepublic.pytr.alarms import Alarms
-from inversionesweb.controller.tradeRepublic.pytr.details import Details
-from inversionesweb.controller.tradeRepublic.pytr.dl import DL
-from inversionesweb.controller.tradeRepublic.pytr.event import Event
-from inversionesweb.controller.tradeRepublic.pytr.portfolio import PORTFOLIO_COLUMNS, Portfolio
-from inversionesweb.controller.tradeRepublic.pytr..rates import RATE_COLUMNS, Rates, parse_isin_input
-from inversionesweb.controller.tradeRepublic.pytr..savings_plans import SavingsPlans
-from inversionesweb.controller.tradeRepublic.pytr.timeline import Timeline
-from inversionesweb.controller.tradeRepublic.pytr.transactions import SUPPORTED_LANGUAGES, TransactionExporter
-from inversionesweb.controller.tradeRepublic.pytr.utils import check_version, get_logger
+from .account import login
+from .alarms import Alarms
+from .details import Details
+from .dl import DL
+from .event import Event
+from .portfolio import PORTFOLIO_COLUMNS, Portfolio
+from .rates import RATE_COLUMNS, Rates, parse_isin_input
+from .savings_plans import SavingsPlans
+from .timeline import Timeline
+from .transactions import SUPPORTED_LANGUAGES, TransactionExporter
+from .utils import check_version, get_logger
 
 
 def get_main_parser():

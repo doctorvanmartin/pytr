@@ -5,9 +5,8 @@ from getpass import getpass
 
 from pygments import formatters, highlight, lexers
 
-# ORIGINAL MODIFICADO 
-from inversionesweb.controller.tradeRepublic.pytr.api import CREDENTIALS_FILE, TradeRepublicApi
-from inversionesweb.controller.tradeRepublic.pytr.utils import get_logger
+from .api import CREDENTIALS_FILE, TradeRepublicApi
+from .utils import get_logger
 
 # ORIGINAL AÑADIDO
 def login_webapp_step_1(phone_no, pin):

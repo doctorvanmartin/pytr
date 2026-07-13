@@ -8,8 +8,7 @@ from typing import Any, Dict, Optional, Tuple
 
 from babel.numbers import NumberFormatError, parse_decimal
 
-# ORIGINAL MODIFICADO
-from inversionesweb.controller.tradeRepublic.pytr.utils import get_logger
+from utils import get_logger
 
 
 class EventType(Enum):

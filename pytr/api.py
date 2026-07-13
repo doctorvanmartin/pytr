@@ -38,9 +38,8 @@ import websockets
 from curl_cffi import requests as cffi_requests
 from playwright.sync_api import sync_playwright
 
-# ORIGINAL MODIFICADO
-from inversionesweb.controller.tradeRepublic.pytr.utils import get_logger
-from inversionesweb.controller.tradeRepublic.pytr.awswaf.aws import AwsWaf
+from .utils import get_logger
+from .awswaf.aws import AwsWaf
 
 home = pathlib.Path.home()
 # ORIGINAL MODIFICADO 

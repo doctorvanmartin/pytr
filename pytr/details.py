@@ -1,8 +1,7 @@
 import asyncio
 from datetime import datetime, timedelta
 
-# ORIGINAL MODIFICADO
-from inversionesweb.controller.tradeRepublic.pytr.utils import preview
+from .utils import preview
 
 class Details:
     def __init__(self, tr, isin):

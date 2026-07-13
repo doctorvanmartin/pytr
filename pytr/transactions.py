@@ -7,10 +7,9 @@ from typing import Any, Iterable, Literal, Optional, TextIO, TypedDict, Union
 
 from babel.numbers import format_decimal
 
-# ORIGINAL MODIFICADO
-from inversionesweb.controller.tradeRepublic.pytr.event import ConditionalEventType, Event, PPEventType
-from inversionesweb.controller.tradeRepublic.pytr.translation import setup_translation
-from inversionesweb.controller.tradeRepublic.pytr.utils import get_logger
+from .event import ConditionalEventType, Event, PPEventType
+from .translation import setup_translation
+from .utils import get_logger
 
 SUPPORTED_LANGUAGES = {
     "cs",

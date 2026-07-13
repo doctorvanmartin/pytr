@@ -4,14 +4,13 @@ from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 from typing import Optional
 
-# ORIGINAL MODIFICADO
-from inversionesweb.controller.tradeRepublic.pytr.tickers import (
+from .tickers import (
     decimal_format,
     fetch_instrument_details,
     fetch_tickers,
     normalize_lang,
 )
-from inversionesweb.controller.tradeRepublic.pytr.utils import get_logger, preview
+from .utils import get_logger, preview
 
 PORTFOLIO_COLUMNS = [
     "Name",
